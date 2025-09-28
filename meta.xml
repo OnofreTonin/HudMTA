@@ -1,0 +1,8 @@
+<meta>
+    <script src="hud.lua" type="client"/>
+    <file src="files/fundo.png"/>
+    <file src="files/Fomeicon.png"/>
+    <file src="files/coleteicon.png"/>
+    <file src="files/sedeicon.png"/>
+    <file src="files/vidaicon.png"/>
+</meta>
